@@ -1,0 +1,45 @@
+# --- Hemligheter (läggs ALDRIG i git) ---
+.env
+.env.*
+!.env.example
+*.env
+!deploy/staging.env.example
+staging.env
+secret.key
+*.pem
+*.key
+*password*.txt
+*passwd*.txt
+pw.tmp
+
+# --- Serverns data (konton, saldon, tävlingar, journaler, säkerhetskopior) ---
+data/
+backup/
+backups/
+migrations/
+*.wal
+*.json.tmp
+*.json.corrupt-*
+ops21.json
+meta-*.json
+
+# --- Beroenden och byggen ---
+node_modules/
+npm-debug.log*
+.npm/
+
+# --- Loggar, tillfälliga filer, editor, OS ---
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+test-results/
+screenshots/
+shots*/
+
+local-data/
